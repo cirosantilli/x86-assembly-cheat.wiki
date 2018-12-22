@@ -1,5 +1,8 @@
 Linkbacks:
 
+- 2018-12: http://zemris.fer.hr/~ssegvic/ar2/lab2.html
+  - http://web.archive.org/web/20181222142233/http://zemris.fer.hr/~ssegvic/ar2/lab2.html
+  - Croatian university computer architecture course: https://en.wikipedia.org/wiki/Faculty_of_Electrical_Engineering_and_Computing,_University_of_Zagreb
 - 2018-05 another traffic peak, but no major linkback. Small one here: http://web.archive.org/web/20180515065216/http://foobt.net/spring2018/csci10_7446/labs/prog15.html https://www.linkedin.com/in/boyd-trolinger-9296444/
 - 2018-04 got a lot of traffic, no linkabacks, so GH star based? Major starrers https://github.com/cbaggers and https://github.com/yupferris
 - 2017-04 http://stbeehive.oracle.com/zimbra/ where beehive is a dogfeeded collaboration tool https://stbeehive.oracle.com/bcentral/ which happens to contain a zimbra instance?
