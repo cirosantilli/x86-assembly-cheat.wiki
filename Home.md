@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2019-08: https://opinionatedguide.github.io/Opinionated%20Engineering.html | https://github.com/opinionatedguide/opinionatedguide.github.io | http://web.archive.org/web/20190820080748/https://opinionatedguide.github.io/Opinionated%20Engineering.html
 - 2018-12: http://zemris.fer.hr/~ssegvic/ar2/lab2.html
   - http://web.archive.org/web/20181222142233/http://zemris.fer.hr/~ssegvic/ar2/lab2.html
   - Croatian university computer architecture course: https://en.wikipedia.org/wiki/Faculty_of_Electrical_Engineering_and_Computing,_University_of_Zagreb
