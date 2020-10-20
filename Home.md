@@ -1,5 +1,6 @@
 Linkbacks:
 
+- 2020-10-19: https://bbs.pediy.com/thread-262772.htm | https://www.chinapyg.com/thread-137932-1-1.html "汇编语言/反向/恶意软件分析-资源的精选列表_2020年10月19日更新"
 - 2019-08: https://opinionatedguide.github.io/Opinionated%20Engineering.html | https://github.com/opinionatedguide/opinionatedguide.github.io | http://web.archive.org/web/20190820080748/https://opinionatedguide.github.io/Opinionated%20Engineering.html
 - 2018-12: http://zemris.fer.hr/~ssegvic/ar2/lab2.html
   - http://web.archive.org/web/20181222142233/http://zemris.fer.hr/~ssegvic/ar2/lab2.html
